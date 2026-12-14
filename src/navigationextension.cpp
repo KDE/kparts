@@ -169,7 +169,8 @@ void NavigationExtension::pasteRequest()
     QString plain(QStringLiteral("plain"));
     QString url = QApplication::clipboard()->text(plain, QClipboard::Selection).trimmed();
     // Remove linefeeds and any whitespace surrounding it.
-    url.remove(QRegularExpression(QStringLiteral("[\\ ]*\\n+[\\ ]*")));
+    static const QRegularExpression newlineRe(QStringLiteral("[\\ ]*\\n+[\\]*"));
+    url.remove(newlineRe);
 
     // Check if it's a URL
     QStringList filters = KUriFilter::self()->pluginNames();
