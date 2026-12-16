@@ -18,7 +18,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdelibs4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-08-12 00:42+0000\n"
+"POT-Creation-Date: 2026-12-14 07:07+0000\n"
 "PO-Revision-Date: 2005-01-28 17:54+0000\n"
 "Last-Translator: Kevin Donnelly <kevin@dotmon.com>\n"
 "Language-Team: Cymraeg\n"
@@ -30,18 +30,18 @@ msgstr ""
 "\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 
-#: navigationextension.cpp:196
+#: navigationextension.cpp:197
 #, fuzzy, kde-format
 #| msgid "<qt>Do you want to search the Internet for <b>%1</b>?"
 msgid "<qt>Do you want to search the Internet for <b>%1</b>?</qt>"
 msgstr "<qt>Ydych eisiau chwilio'r Rhyngrwyd am <b>%1</b>?"
 
-#: navigationextension.cpp:197
+#: navigationextension.cpp:198
 #, kde-format
 msgid "Internet Search"
 msgstr "Chwiliad Rhyngrwyd"
 
-#: navigationextension.cpp:198
+#: navigationextension.cpp:199
 #, kde-format
 msgid "&Search"
 msgstr " &Chwilio"

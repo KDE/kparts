@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kparts\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-08-12 00:42+0000\n"
+"POT-Creation-Date: 2026-12-14 07:07+0000\n"
 "PO-Revision-Date: 2021-09-15 21:00+0630\n"
 "Last-Translator: \n"
 "Language-Team: Burmese <kde-i18n-doc@kde.org>\n"
@@ -18,17 +18,17 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Poedit 2.2.1\n"
 
-#: navigationextension.cpp:196
+#: navigationextension.cpp:197
 #, kde-format
 msgid "<qt>Do you want to search the Internet for <b>%1</b>?</qt>"
 msgstr "<qt>အင်တာနက်တွင် <b>%1</b> ကို သင်ရှာချင်ပါသလား။</qt>"
 
-#: navigationextension.cpp:197
+#: navigationextension.cpp:198
 #, kde-format
 msgid "Internet Search"
 msgstr "အင်တာနက်ရှာဖွေမှု"
 
-#: navigationextension.cpp:198
+#: navigationextension.cpp:199
 #, kde-format
 msgid "&Search"
 msgstr "&Sရှာမည်"

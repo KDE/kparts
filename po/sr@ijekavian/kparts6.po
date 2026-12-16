@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kparts5\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-08-12 00:42+0000\n"
+"POT-Creation-Date: 2026-12-14 07:07+0000\n"
 "PO-Revision-Date: 2026-10-06 08:03+0200\n"
 "Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
 "Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
@@ -22,17 +22,17 @@ msgstr ""
 "X-Text-Markup: kde4\n"
 "X-Environment: kde\n"
 
-#: navigationextension.cpp:196
+#: navigationextension.cpp:197
 #, kde-format
 msgid "<qt>Do you want to search the Internet for <b>%1</b>?</qt>"
 msgstr "<qt>Желите ли да потражите <b>%1</b> на Интернету?</qt>"
 
-#: navigationextension.cpp:197
+#: navigationextension.cpp:198
 #, kde-format
 msgid "Internet Search"
 msgstr "Претрага на Интернету"
 
-#: navigationextension.cpp:198
+#: navigationextension.cpp:199
 #, kde-format
 msgid "&Search"
 msgstr "&Тражи"

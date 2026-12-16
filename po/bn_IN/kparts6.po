@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdelibs4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-08-12 00:42+0000\n"
+"POT-Creation-Date: 2026-12-14 07:07+0000\n"
 "PO-Revision-Date: 2009-12-28 14:35+0530\n"
 "Last-Translator: Runa Bhattacharjee <runab@redhat.com>\n"
 "Language-Team: Bengali INDIA <anubad@lists.ankur.org.in>\n"
@@ -20,17 +20,17 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "X-Generator: KBabel 1.11.4\n"
 
-#: navigationextension.cpp:196
+#: navigationextension.cpp:197
 #, kde-format
 msgid "<qt>Do you want to search the Internet for <b>%1</b>?</qt>"
 msgstr "<qt><b>%1</b> সম্বন্ধে ইন্টারনেটে অনুসন্ধান করা হবে কি?</qt>"
 
-#: navigationextension.cpp:197
+#: navigationextension.cpp:198
 #, kde-format
 msgid "Internet Search"
 msgstr "ইন্টারনেটে অনুসন্ধান"
 
-#: navigationextension.cpp:198
+#: navigationextension.cpp:199
 #, kde-format
 msgid "&Search"
 msgstr "অনুসন্ধান (&S)"

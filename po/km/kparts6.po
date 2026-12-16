@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdelibs4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-08-12 00:42+0000\n"
+"POT-Creation-Date: 2026-12-14 07:07+0000\n"
 "PO-Revision-Date: 2012-06-27 10:04+0700\n"
 "Last-Translator: Khoem Sokhem <khoemsokhem@khmeros.info>\n"
 "Language-Team: Khmer\n"
@@ -16,17 +16,17 @@ msgstr ""
 "X-Generator: KBabel 1.11.4\n"
 "X-Language: km-KH\n"
 
-#: navigationextension.cpp:196
+#: navigationextension.cpp:197
 #, kde-format
 msgid "<qt>Do you want to search the Internet for <b>%1</b>?</qt>"
 msgstr "<qt>តើអ្នក​ចង់​ស្វែងរក <b>%1</b> តាម​អ៊ីនធឺណិត​ឬ ?</qt>"
 
-#: navigationextension.cpp:197
+#: navigationextension.cpp:198
 #, kde-format
 msgid "Internet Search"
 msgstr "ស្វែងរក​តាម​អ៊ីនធឺណិត"
 
-#: navigationextension.cpp:198
+#: navigationextension.cpp:199
 #, kde-format
 msgid "&Search"
 msgstr "ស្វែង​រក"
