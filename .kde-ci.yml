@@ -11,3 +11,4 @@ Options:
  cppcheck-ignore-files: ['templates/']
  enable-lsan: True
  run-installed-library-check-on: ['@all']
+ enable-ubsan: True
